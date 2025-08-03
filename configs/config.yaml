@@ -1,0 +1,14 @@
+server:
+  name: "go-github-requirements-processor"
+  version: "1.0.0"
+  port: 8080
+
+github:
+  app_id: 0  # Set via environment variable
+  installation_id: 0  # Set via environment variable
+  private_key_path: ""  # Set via environment variable
+
+security:
+  max_file_size: 52428800  # 50MB
+  temp_dir: "/tmp"
+  rate_limit: 100
